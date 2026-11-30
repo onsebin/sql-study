@@ -7,4 +7,4 @@ sql 학습기록 &amp; 오답노트
 ## 오답노트
 | 날짜 | 문제 | 틀린 이유 | 다시 볼 포인트 |
 |---|---|---|---|
-| 2026-12-01 | 프로그래머스 - (문제명) | | |
+| 2026-12-01 | 프로그래머스 - (평균값구하기) | 잘 몰랐음| SELECT ROUND(AVG(DAILY_FEE)) AS AVERAGE_FEE FROM CAR WHERE CAR_TYPE='SUV' |
