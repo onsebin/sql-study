@@ -8,3 +8,4 @@ sql 학습기록 &amp; 오답노트
 | 날짜 | 문제 | 틀린 이유 | 다시 볼 포인트 |
 |---|---|---|---|
 | 2026-12-01 | 프로그래머스 - (평균값구하기) | 잘 몰랐음| SELECT ROUND(AVG(DAILY_FEE)) AS AVERAGE_FEE FROM CAR WHERE CAR_TYPE='SUV' |
+| 2026-12-07 | 프로그래머스 - (오름차순/내림차순) | 잘 몰랐음| SELECT FLAVOR FROM FIRST_HALF ORDER BY TOTAL_ORDER DESC, SHIPMENT_ID ASC; |
